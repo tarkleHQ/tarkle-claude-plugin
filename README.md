@@ -4,13 +4,7 @@ Tarkle keeps your team's business files in shared workspaces. This plugin connec
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin install tarkle --marketplace tarkleHQ/tarkle-mcp-server
-```
-
-In claude.ai and Cowork, add Tarkle from the directory.
+Add Tarkle from the Claude directory, in Claude Code, Cowork or claude.ai. Claude opens a Tarkle sign-in page the first time it uses it.
 
 ## What it adds
 
@@ -35,7 +29,7 @@ Most tools only read: they list and search your workspaces, files, folders, tags
 - **Delete.** Tools can move files to the recovery bin (a file leaves the bin when the plan's bin retention ends), remove a tag from every file and folder, delete or close file requests, delete webhooks, cancel invitations, remove people from a workspace or a team folder, and remove a custom domain (links on it stop working).
 - **Pay.** No tool buys, upgrades or charges anything, and no tool sells files. Asking questions about your files and preparing scans or recordings for search spend the workspace's AI credits. Inviting a member uses a seat on plans with a seat limit, and creating a workspace counts toward the plan's workspace limit.
 - **Change access.** Tools can invite people, change a member's role (an Admin can manage the team and billing), remove members, add people to a team folder, switch a contact's client portal access on or off, and set a contact's upload limit.
-- **Fetch.** `tarkle_upload_from_url` downloads a file from a public https address you give it and saves it in your workspace (up to 50 MB).
+- **Fetch.** `tarkle_upload_from_url` fetches a file from a public web address you give it and saves it in your workspace (up to 50 MB).
 
 Many of these tools first return a preview, and your assistant asks you to confirm before it goes ahead. Tarkle does not enforce that step in the connector, so connect only an assistant you trust. A workspace owner can turn off groups of actions for AI assistants and hide folders from them in Settings > AI agents. You can disconnect Tarkle at any time.
 
